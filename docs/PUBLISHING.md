@@ -7,11 +7,11 @@ This repository is a zero-dependency DSH bundle. Release artifacts need no compi
 1. Create a public GitHub repository named `dsh-scholar-atlas` and push `main`.
 2. Add the `dsh-plugin` topic so the repository is discoverable by plugin catalogs.
 3. Fill in `repository`, `homepage`, and `bugs` in `package.json`.
-4. Tag `v1.0.0` and attach a packaged tarball to a GitHub Release:
+4. Tag `v1.0.1` and attach a packaged tarball to a GitHub Release:
 
    ```sh
    pnpm pack
-   gh release create v1.0.0 dsh-scholar-atlas-1.0.0.tgz --generate-notes
+   gh release create v1.0.1 dsh-scholar-atlas-1.0.1.tgz --generate-notes
    ```
 
 ## Custom DSH market index (no npm required)
@@ -29,7 +29,7 @@ The built-in **Discover** feed of DSH reads format-1 plugin market indexes. This
 Users need Git installed because the custom-index install source is Git. Alternatively, they can install the release tarball directly:
 
 ```sh
-dsh plugin --profile <profile> add https://github.com/xiaoqiqizi0309/dsh-scholar-atlas/releases/download/v1.0.0/dsh-scholar-atlas-1.0.0.tgz
+dsh plugin --profile <profile> add https://github.com/xiaoqiqizi0309/dsh-scholar-atlas/releases/download/v1.0.1/dsh-scholar-atlas-1.0.1.tgz
 ```
 
 On DSH Desktop, use **Plugins → Add plugin** with the GitHub URL or tarball URL; the desktop profile is managed by the app.

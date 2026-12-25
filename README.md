@@ -48,16 +48,16 @@ https://cdn.jsdelivr.net/gh/xiaoqiqizi0309/dsh-scholar-atlas@main/market/index.j
 
 ### 方式二：从 GitHub Release 安装包安装（无需 Git）
 
-从 [Releases](https://github.com/xiaoqiqizi0309/dsh-scholar-atlas/releases) 下载 `dsh-scholar-atlas-1.0.0.tgz`，然后在 DSH 的 **Plugins → Add plugin** 中填入该文件的 URL：
+从 [Releases](https://github.com/xiaoqiqizi0309/dsh-scholar-atlas/releases) 下载 `dsh-scholar-atlas-1.0.1.tgz`，然后在 DSH 的 **Plugins → Add plugin** 中填入该文件的 URL：
 
 ```text
-https://github.com/xiaoqiqizi0309/dsh-scholar-atlas/releases/download/v1.0.0/dsh-scholar-atlas-1.0.0.tgz
+https://github.com/xiaoqiqizi0309/dsh-scholar-atlas/releases/download/v1.0.1/dsh-scholar-atlas-1.0.1.tgz
 ```
 
 命令行（`dsh web` 等 profile）等价写法：
 
 ```sh
-dsh plugin --profile <your-profile> add https://github.com/xiaoqiqizi0309/dsh-scholar-atlas/releases/download/v1.0.0/dsh-scholar-atlas-1.0.0.tgz
+dsh plugin --profile <your-profile> add https://github.com/xiaoqiqizi0309/dsh-scholar-atlas/releases/download/v1.0.1/dsh-scholar-atlas-1.0.1.tgz
 ```
 
 > DSH Desktop 的 `desktop` profile 由应用自己管理，不能通过命令行 `--profile desktop` 安装；请在桌面应用的插件页面操作。

@@ -1,6 +1,6 @@
 {
   "name": "dsh-scholar-atlas",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Scholar Atlas — a visual academic profile and bilingual CV studio for DeepSeek Harness.",
   "license": "MIT",
