@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Scholar Atlas">
+  <defs>
+    <linearGradient id="sa-bg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18344f"/>
+      <stop offset="1" stop-color="#0d6a68"/>
+    </linearGradient>
+    <linearGradient id="sa-glow" x1="18" y1="16" x2="46" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7fe0d4" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#f4c76b" stop-opacity=".15"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#sa-bg)"/>
+  <circle cx="47" cy="15" r="14" fill="url(#sa-glow)"/>
+  <path d="M14 42.5c7-1.7 12.7-.4 18 3.8 5.3-4.2 11-5.5 18-3.8V20c-7-1.5-12.8-.2-18 4-5.2-4.2-11-5.5-18-4v22.5Z" fill="none" stroke="#f3faf8" stroke-width="2.1" stroke-linejoin="round"/>
+  <path d="M32 24v22.2" stroke="#f3faf8" stroke-width="2.1"/>
+  <path d="M20 37.5v-4.2M24.5 37.5v-6.8M29 37.5v-3.1" stroke="#7fe0d4" stroke-width="2.3" stroke-linecap="round"/>
+  <path d="M37.5 37.5v-5M42 37.5v-8.3M46.5 37.5v-3.7" stroke="#f4c76b" stroke-width="2.3" stroke-linecap="round"/>
+  <circle cx="48" cy="12" r="3.2" fill="#f4c76b"/>
+</svg>

@@ -1,0 +1,68 @@
+{
+  "name": "dsh-scholar-atlas",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Scholar Atlas — a visual academic profile and bilingual CV studio for DeepSeek Harness.",
+  "license": "MIT",
+  "author": "xiaoqiqizi0309",
+  "homepage": "https://github.com/xiaoqiqizi0309/dsh-scholar-atlas#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiaoqiqizi0309/dsh-scholar-atlas.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xiaoqiqizi0309/dsh-scholar-atlas/issues"
+  },
+  "main": "./index.js",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "market": "node scripts/market-index.mjs",
+    "test": "node tests/client.test.mjs && node tests/providers.test.mjs && node tests/locale.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib/providers.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "academic-profile",
+    "orcid",
+    "openalex",
+    "web-of-science",
+    "researchgate",
+    "citation-metrics",
+    "cv",
+    "resume",
+    "docx"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
