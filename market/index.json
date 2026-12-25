@@ -1,0 +1,73 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Scholar Atlas — academic profile & bilingual CV studio",
+    "zh": "学术画像 — 可视化学术档案与中英文简历工坊"
+  },
+  "description": {
+    "en": "Build a visual academic profile from ORCID, OpenAlex, Web of Science, and imported records, then export a Chinese or English CV as DOCX.",
+    "zh": "连接 ORCID、OpenAlex、Web of Science 与导入数据，生成可视化学术画像，并一键导出中文或英文 DOCX 简历。"
+  },
+  "metadata": {
+    "categories": {
+      "academic": {
+        "title": {
+          "en": "Academic profiles",
+          "zh": "学术画像"
+        }
+      }
+    },
+    "labels": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-scholar-atlas",
+      "title": {
+        "en": "Scholar Atlas",
+        "zh": "学术画像"
+      },
+      "description": {
+        "en": "A visual academic profile platform with education, appointments, publications, citation metrics, ORCID / Web of Science connectors, and one-click Chinese or English CV export.",
+        "zh": "学术画像平台：教育经历、任职、研究成果、引用指标、ORCID / Web of Science 数据接入，以及一键生成中文或英文简历。"
+      },
+      "icon": "icon.svg",
+      "author": "xiaoqiqizi0309",
+      "homepage": "https://github.com/xiaoqiqizi0309/dsh-scholar-atlas",
+      "repository": {
+        "url": "https://github.com/xiaoqiqizi0309/dsh-scholar-atlas"
+      },
+      "metadata": {
+        "category": "academic",
+        "keywords": [
+          "academic-profile",
+          "orcid",
+          "openalex",
+          "web-of-science",
+          "researchgate",
+          "citations",
+          "h-index",
+          "cv",
+          "resume",
+          "docx",
+          "学术画像",
+          "简历"
+        ],
+        "labels": []
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798187958,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/xiaoqiqizi0309/dsh-scholar-atlas",
+            "commit": "f393dfb03b8cad94c68d4bd28d3eb74535e44d24"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
