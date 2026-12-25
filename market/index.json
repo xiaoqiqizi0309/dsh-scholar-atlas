@@ -56,12 +56,12 @@
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "publishTimestamp": 1798187958,
+          "version": "1.0.1",
+          "publishTimestamp": 1798216053,
           "source": {
             "type": "git",
             "url": "https://github.com/xiaoqiqizi0309/dsh-scholar-atlas",
-            "commit": "f393dfb03b8cad94c68d4bd28d3eb74535e44d24"
+            "commit": "449488bed7eb5ba529190a5072d35aa970436bbf"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.3.0"
